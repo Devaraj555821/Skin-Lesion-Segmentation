@@ -4,7 +4,7 @@
 
 This repository contains the course project implementation and report for binary skin-lesion segmentation from dermoscopic images. The project compares four segmentation architectures and studies an encoder-attention design, a hybrid boundary-aware loss, and test-time augmentation (TTA).
 
-> **Project naming:** The project is titled *Skin Lesion Segmentation*. DAC-202 is the course code, not the project title or repository name.
+> **Project naming:** The project is titled *Skin Lesion Segmentation*. 
 
 ## Project overview
 
